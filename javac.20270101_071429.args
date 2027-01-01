@@ -1,0 +1,14 @@
+-encoding
+utf8
+-Xmaxerrs
+4000
+-d
+/tmp/c
+src/main/java/ir/sazeh/ClientSide.java
+src/main/java/ir/sazeh/EventClient.java
+src/main/java/ir/sazeh/Events.java
+src/main/java/ir/sazeh/Gen.java
+src/main/java/ir/sazeh/SazehMod.java
+src/main/java/ir/sazeh/Tanzimat.java
+src/main/java/ir/sazeh/TanzimatClient.java
+src/main/java/ir/sazeh/Theme.java
